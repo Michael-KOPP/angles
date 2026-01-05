@@ -158,8 +158,6 @@ auto d = 1.57_radf;    // radians float
 
 `mkp::trigo` ensures **safety, clarity, and correctness** for all applications involving circular angles: robotics, games, simulations, physics, or graphics.
 
-Here’s a professional **Build / Installation section** for your README, based directly on your `CMakeLists.txt` setup and using standard CMake conventions:
-
 ---
 
 ## Build and Installation
